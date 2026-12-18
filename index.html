@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promedi Ilunga | Freelance Developer</title>
+    <meta name="description" content="Portfolio of Promedi Ilunga, freelance web and mobile application developer.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #111a2e;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            padding: 110px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 15px auto 25px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 8px;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #38bdf8;
+        }
+
+        .about {
+            background: #111a2e;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            color: #cbd5e1;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #172238;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #263650;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .contact {
+            text-align: center;
+            background: #111a2e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Promedi.</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Hi, I'm <span>Promedi Ilunga</span></h1>
+        <h3>Freelance Developer | Web & Mobile Applications</h3>
+
+        <p>
+            I build modern, functional and user-friendly digital
+            experiences. I help small businesses strengthen their
+            online presence through professional websites and
+            digital solutions.
+        </p>
+
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </header>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm Promedi, a freelance developer passionate about
+            technology, creativity and problem-solving.
+            I enjoy transforming ideas into practical digital
+            solutions and continuously improving my development
+            skills through hands-on projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="card"><h3>Frontend</h3><p>HTML, CSS, JavaScript</p></div>
+            <div class="card"><h3>Mobile Development</h3><p>React Native, Kotlin</p></div>
+            <div class="card"><h3>Programming</h3><p>TypeScript</p></div>
+            <div class="card"><h3>Tools</h3><p>Git, GitHub, VS Code, Android Studio, Figma</p></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>NK Garden Services</h3>
+                <p>A business website project designed to improve online visibility for a gardening and tree-felling service.</p>
+            </div>
+
+            <div class="card">
+                <h3>Chef's Menu Manager</h3>
+                <p>A mobile application project for managing restaurant menus, searching dishes and organising menu items.</p>
+            </div>
+
+            <div class="card">
+                <h3>WeatherWise</h3>
+                <p>An Android weather application project developed as part of my mobile development learning.</p>
+            </div>
+
+            <div class="card">
+                <h3>BudgetWise</h3>
+                <p>A budgeting application project designed to help users track income, expenses and balances.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Let's Work Together</h2>
+        <p>Have a business that needs a professional website?</p>
+        <p>Let's discuss how I can help bring your ideas to life.</p>
+
+        <a href="mailto:promediilunga121@gmail.com" class="btn">
+            Email Me
+        </a>
+
+        <a href="https://github.com/Promza-20" class="btn">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/promedi-ilunga-1153793a3" class="btn">
+            LinkedIn
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Promedi Ilunga. All rights reserved.</p>
+        <p>Designed and developed by Promedi.</p>
+    </footer>
+
+</body>
+</html>
